@@ -1,62 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#123c2c">
-  <title>EBD Gestão</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f3f5f3;
-      color: #24352b;
-    }
-    header {
-      background: #123c2c;
-      color: white;
-      padding: 28px 20px;
-      text-align: center;
-    }
-    header h1 { margin: 0 0 8px; }
-    main {
-      max-width: 650px;
-      margin: 25px auto;
-      padding: 0 16px;
-    }
-    .card {
-      background: white;
-      padding: 20px;
-      margin-bottom: 15px;
-      border-radius: 12px;
-      box-shadow: 0 2px 8px #00000012;
-    }
-    h2 { color: #123c2c; }
-    .status {
-      color: #56705f;
-      font-size: 14px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EBD Gestão</title>
 </head>
-<body>
-  <header>
-    <h1>EBD Gestão</h1>
-    <p>Escola Bíblica Dominical</p>
-  </header>
+<body style="background:#123c2c;color:white;font-family:Arial;text-align:center;padding:40px 15px">
 
-  <main>
-    <section class="card">
-      <h2>Bem-vindo!</h2>
-      <p>Sistema de gestão da Escola Bíblica Dominical.</p>
-      <p class="status">Primeira versão em construção.</p>
-    </section>
+<h1>EBD GESTÃO</h1>
 
-    <section class="card">
-      <h2>Gestão da EBD</h2>
-      <p>Em breve você poderá gerenciar alunos, professores,
-      classes, frequência e revistas.</p>
-    </section>
-  </main>
+<h2>Escola Bíblica Dominical</h2>
+
+<p>Nosso aplicativo está funcionando!</p>
+
+<p>Bem-vindo ao sistema de gestão da EBD.</p>
+
 </body>
 </html>
