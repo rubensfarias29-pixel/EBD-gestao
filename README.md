@@ -1,2 +1,2 @@
-# EBD-Gest-o-
+# EBD Gestão 
 Sistema de Gestão da EBD 
